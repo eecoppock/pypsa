@@ -1,0 +1,4 @@
+pypsa>=1.2.1
+jupyter>=1.1.1
+matplotlib>=3.10
+pandas>=2.0
